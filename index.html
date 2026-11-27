@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#091426">
+<title>OlympiDieu - Ngân hàng đề thi</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #091426;
+  color: #f4f6fa;
+  line-height: 1.6;
+}
+
+header {
+  background: #101f36;
+  padding: 18px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #293b56;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #e9bd58;
+}
+
+.logo span {
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #d7dfec;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #e9bd58;
+}
+
+.login {
+  background: #d6a943;
+  color: #101a2a;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 75px 7%;
+  text-align: center;
+  background: linear-gradient(135deg,#142b4c,#091426);
+}
+
+.hero small {
+  color: #e9bd58;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 7vw, 55px);
+  margin: 18px 0;
+}
+
+.hero h1 span {
+  color: #e9bd58;
+}
+
+.hero p {
+  color: #bdc8d9;
+  max-width: 600px;
+  margin: auto;
+}
+
+.primary {
+  display: inline-block;
+  margin-top: 28px;
+  background: #d6a943;
+  color: #101a2a;
+  padding: 13px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.container {
+  padding: 45px 6%;
+}
+
+.section-title {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #aab8cc;
+  margin-bottom: 25px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+  padding: 0 6%;
+  margin-top: -20px;
+  position: relative;
+}
+
+.stat {
+  background: #14243c;
+  border: 1px solid #30415c;
+  border-radius: 12px;
+  padding: 20px 8px;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  color: #e9bd58;
+  font-size: 25px;
+}
+
+.stat span {
+  font-size: 12px;
+  color: #bdc8d9;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+}
+
+.card {
+  background: #14243c;
+  border: 1px solid #30415c;
+  border-radius: 13px;
+  padding: 22px;
+  transition: .2s;
+}
+
+.card:hover {
+  border-color: #e9bd58;
+  transform: translateY(-3px);
+}
+
+.card .icon {
+  font-size: 30px;
+}
+
+.card h3 {
+  margin: 12px 0 7px;
+  color: #f2cc70;
+}
+
+.card p {
+  color: #bdc8d9;
+  font-size: 14px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #e9bd58;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.competition {
+  background: linear-gradient(120deg,#18365c,#14243c);
+  border: 1px solid #425675;
+  padding: 28px;
+  border-radius: 15px;
+}
+
+.competition h2 {
+  color: #f2cc70;
+  margin-bottom: 12px;
+}
+
+footer {
+  background: #060e1b;
+  border-top: 1px solid #293b56;
+  padding: 30px 6%;
+  text-align: center;
+  color: #9cacc1;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    padding: 55px 5%;
+  }
+
+  .stats {
+    gap: 8px;
+  }
+
+  .stat {
+    padding: 14px 4px;
+  }
+
+  .stat strong {
+    font-size: 21px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🏆 Olympi<span>Dieu</span></div>
+
+  <nav>
+    <a href="#home">Trang chủ</a>
+    <a href="#bank">Ngân hàng đề</a>
+    <a href="#create">Tạo đề</a>
+    <a href="#competition">Thi đấu</a>
+  </nav>
+
+  <button class="login" onclick="alert('Chức năng đăng nhập sẽ được phát triển ở bước tiếp theo!')">
+    Đăng nhập
+  </button>
+</header>
+
+<section class="hero" id="home">
+  <small>KNOWLEDGE • CHALLENGE • GLORY</small>
+
+  <h1>Chinh phục đỉnh cao<br>
+    <span>tri thức</span>
+  </h1>
+
+  <p>
+    Nền tảng ngân hàng câu hỏi và tổ chức thi đấu
+    kiến thức theo phong cách Đường lên đỉnh Olympia.
+  </p>
+
+  <a href="#bank" class="primary">Khám phá ngân hàng đề →</a>
+</section>
+
+<section class="stats">
+  <div class="stat">
+    <strong>0</strong>
+    <span>Câu hỏi</span>
+  </div>
+
+  <div class="stat">
+    <strong>0</strong>
+    <span>Bộ đề thi</span>
+  </div>
+
+  <div class="stat">
+    <strong>0</strong>
+    <span>Cuộc thi</span>
+  </div>
+</section>
+
+<section class="container" id="bank">
+  <h2 class="section-title">📚 Ngân hàng câu hỏi</h2>
+  <p class="subtitle">
+    Khám phá kho tàng tri thức đa lĩnh vực.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🌍</div>
+      <h3>Địa lý</h3>
+      <p>Địa lý tự nhiên, kinh tế - xã hội và thế giới.</p>
+      <a href="#create">Khám phá →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📜</div>
+      <h3>Lịch sử</h3>
+      <p>Lịch sử Việt Nam và lịch sử thế giới.</p>
+      <a href="#create">Khám phá →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧬</div>
+      <h3>Sinh học</h3>
+      <p>Kiến thức sinh học và thế giới tự nhiên.</p>
+      <a href="#create">Khám phá →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">⚗️</div>
+      <h3>Hóa học</h3>
+      <p>Hóa học cơ bản và ứng dụng thực tiễn.</p>
+      <a href="#create">Khám phá →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">➗</div>
+      <h3>Toán học</h3>
+      <p>Tư duy logic và khả năng tính toán.</p>
+      <a href="#create">Khám phá →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📖</div>
+      <h3>Văn học</h3>
+      <p>Văn học Việt Nam và văn học thế giới.</p>
+      <a href="#create">Khám phá →</a>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="create">
+  <div class="competition">
+    <h2>✍️ Xây dựng bộ đề thi</h2>
+    <p>
+      Tạo những bộ câu hỏi của riêng bạn,
+      lựa chọn môn học và xây dựng thử thách kiến thức.
+    </p>
+    <a href="#home" class="primary">Sắp ra mắt</a>
+  </div>
+</section>
+
+<section class="container" id="competition">
+  <div class="competition">
+    <h2>🏆 Đấu trường OlympiDieu</h2>
+    <p>
+      Khởi động – Vượt chướng ngại vật –
+      Tăng tốc – Về đích.
+    </p>
+    <a href="#home" class="primary">Sắp ra mắt</a>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">OlympiDieu</div>
+  <p>Knowledge • Challenge • Glory</p>
+  <p>© 2026 OlympiDieu. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
